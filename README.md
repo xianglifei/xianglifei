@@ -1,6 +1,6 @@
 ## Hi, I'm Felix
 
-感谢这个 AI 横行的时代，让智力像水电煤一样无限供给<br>
+感谢这个 AI 风行的时代，让智力像水电煤一样无限供给<br>
 Builder, Dreamer — my salute to the Token Era.
 
 ## Now Working On
